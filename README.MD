@@ -77,7 +77,7 @@ Start tracking your budget!
 
 <div align="center">
 
-  Developed with ❤️ by **[Elif Yüzer](https://github.com/elif-yuzer/wallet-app)**
+  Developed with ❤️ by **[Elif Yüzer]  https://elif-yuzer.github.io/wallet-app/
   
   *Life is more enjoyable with coding 😎*
 
